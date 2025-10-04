@@ -1,0 +1,84 @@
+.site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+.site-content {
+  flex: 1;
+  padding: 0;
+}
+
+.web-heading-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-color);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+  position: relative;
+  background-color: #e8e8e8;
+  padding: 24px;
+  border-radius: 4px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.webForgottonDetails {
+  text-align: left;
+  margin: 16px 0 32px;
+}
+
+.webForgottonDetails a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.webForgottonDetails a:hover {
+  text-decoration: underline;
+}
+
+.mb-25 {
+  margin-bottom: 16px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px;
+  background-color: white;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.di-eye {
+  position: absolute;
+  right: 12px;
+  top: 42px;
+  cursor: pointer;
+  color: #64748B;
+  width: 20px;
+  height: 20px;
+}
+
+.info-text {
+  color: var(--text-color);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.paragraph-wrapper {
+  background-color: transparent !important;
+  padding: 0 !important;
+}

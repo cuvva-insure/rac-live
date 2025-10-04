@@ -1,0 +1,181 @@
+:root {
+  --primary-color: #FF4D00;
+  --text-color: #1A1A1A;
+  --border-color: #E5E7EB;
+  --background-color: #FFFFFF;
+}
+
+* {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.bg-header-background {
+  background-color: var(--primary-color);
+  padding: 16px 24px;
+}
+
+.headerLogo {
+  width: 71px;
+  height: 24px;
+  background-image: url('https://www.rac.co.uk/images/rac-logo.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: brightness(0) invert(1);
+}
+
+.btn-extra.danger {
+  background-color: white;
+  border: 2px solid white;
+  color: var(--primary-color);
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-extra.danger:hover {
+  background-color: transparent;
+  color: white;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #E2E8F0;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  transition: all 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 16px;
+  border: 2px solid transparent;
+  text-transform: none;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #E63E00;
+  border-color: #E63E00;
+}
+
+.btn-info {
+  background-color: white;
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-info:hover {
+  background-color: #FFF5F0;
+}
+
+.web-page-footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 24px;
+  margin-top: auto;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.trademark-text {
+  font-size: 12px;
+  color: #9CA3AF;
+  max-width: 800px;
+  margin: 24px auto 0;
+  line-height: 1.6;
+}
+
+.combine-input {
+  display: flex;
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.inline-control {
+  width: 33.333%;
+  padding: 12px;
+  border: 2px solid #E2E8F0;
+  font-size: 16px;
+  background-color: white;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.inline-control:first-child {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border-right: none;
+}
+
+.inline-control:nth-child(2) {
+  border-left: 1px solid #E2E8F0;
+  border-right: 1px solid #E2E8F0;
+}
+
+.inline-control:last-child {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  border-left: none;
+}
+
+.inline-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  position: relative;
+  z-index: 1;
+}
+
+/* Remove spinner buttons from number inputs */
+.inline-control::-webkit-outer-spin-button,
+.inline-control::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.inline-control[type=number] {
+  -moz-appearance: textfield;
+}
